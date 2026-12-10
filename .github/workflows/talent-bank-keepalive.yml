@@ -7,7 +7,7 @@ name: Talent Bank keep-alive
 
 on:
   schedule:
-    - cron: "17 13 * * 1,4"   # Mon + Thu, ~8:17am Eastern
+      - cron: "17 13,1 * * *"   # daily, ~8:17am and ~8:17pm Eastern
   workflow_dispatch:          # lets you run it by hand from the Actions tab
 
 jobs:

@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>B2B CLM 300+ Q3 2026 Earnings Call Analysis</title>
+  <meta name="description" content="How 67 public B2B companies talked about their customers on Q3 2026 earnings calls, scored on Expansion, Retention, Adoption, Engagement and Advocacy." />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f5f5f3; color: #1a1a1a; min-height: 100vh; display: flex; flex-direction: column; }
+    header { background: #fff; border-bottom: 1px solid #e5e5e5; padding: 1rem 2rem; display: flex; align-items: center; justify-content: space-between; }
+    main { flex: 1; display: flex; flex-direction: column; }
+    #gate { flex: 1; display: flex; align-items: center; justify-content: center; padding: 3rem 1.5rem; }
+    .gate-wrap { display: flex; gap: 1.5rem; align-items: stretch; justify-content: center; flex-wrap: wrap; width: 100%; max-width: 900px; }
+    .gate-card { background: #fff; border: 1px solid #e5e5e5; border-radius: 16px; padding: 2.5rem 2rem; flex: 0 1 420px; width: 100%; text-align: center; }
+    .gate-card h1 { font-size: 20px; font-weight: 600; margin-bottom: 0.5rem; letter-spacing: -0.02em; }
+    .gate-card p { font-size: 14px; color: #6b7280; line-height: 1.6; margin-bottom: 1rem; }
+    .gate-card p strong { color: #1a1a1a; font-weight: 500; }
+    .subscribe-link { font-size: 12px; color: #9ca3af; margin-bottom: 1.5rem !important; }
+    .subscribe-link a { color: #6366f1; text-decoration: none; }
+    .subscribe-link a:hover { text-decoration: underline; }
+    input[type="email"] { width: 100%; padding: 10px 14px; font-size: 14px; border: 1px solid #d1d5db; border-radius: 8px; outline: none; margin-bottom: 0.625rem; color: #1a1a1a; }
+    input[type="email"]:focus { border-color: #6366f1; box-shadow: 0 0 0 3px rgba(99,102,241,0.1); }
+    .btn-primary { width: 100%; padding: 10px 14px; font-size: 14px; font-weight: 500; background: #1a1a1a; color: #fff; border: none; border-radius: 8px; cursor: pointer; }
+    .btn-primary:hover { background: #333; }
+    .status-msg { font-size: 13px; margin-top: 0.625rem; min-height: 18px; color: #6b7280; }
+    .status-msg.error { color: #dc2626; }
+    .new-banner { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; text-align: left; background: #e6f8fa; border: 1px solid #b3e9f0; border-left: 4px solid #00B4CC; border-radius: 10px; padding: 12px 16px; margin-bottom: 1.25rem; font-size: 13px; line-height: 1.5; }
+    .new-badge { display: inline-flex; align-items: center; gap: 5px; background: #00B4CC; color: #fff; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; padding: 4px 10px 4px 8px; border-radius: 999px; }
+    .new-badge svg { width: 14px; height: 14px; }
+
+    .panel { flex: 1 1 340px; max-width: 420px; background: #fff; border: 1px solid #e5e5e5; border-radius: 16px; padding: 1.75rem 1.75rem 1.5rem; text-align: left; }
+    .panel h2 { font-size: 16px; font-weight: 600; letter-spacing: -0.01em; }
+    .panel .sub { font-size: 12px; color: #9ca3af; margin-top: 2px; margin-bottom: 1.25rem; }
+    .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: #e5e5e5; border: 1px solid #e5e5e5; border-radius: 10px; overflow: hidden; margin-bottom: 1.5rem; }
+    .stat { background: #fff; padding: 12px 14px; }
+    .stat-value { font-size: 26px; font-weight: 600; letter-spacing: -0.03em; line-height: 1.1; font-variant-numeric: tabular-nums; }
+    .stat-pct { font-size: 14px; font-weight: 500; color: #6b7280; margin-left: 4px; letter-spacing: 0; }
+    .stat-label { font-size: 12px; color: #6b7280; margin-top: 3px; }
+    .panel h3 { font-size: 13px; font-weight: 600; margin-bottom: 0.625rem; }
+    .bar-row { display: grid; grid-template-columns: 96px 1fr 40px; align-items: center; gap: 10px; font-size: 12px; margin-bottom: 7px; }
+    .bar-name { color: #374151; }
+    .bar-track { height: 8px; background: #f0f0ee; border-radius: 4px; overflow: hidden; }
+    .bar-fill { height: 100%; background: #00B4CC; border-radius: 4px; width: 0; transition: width 0.6s ease-out; }
+    .bar-count { text-align: right; color: #6b7280; font-variant-numeric: tabular-nums; }
+    .panel-foot { font-size: 12px; color: #6b7280; margin-top: 1.25rem; padding-top: 0.875rem; border-top: 1px solid #f0f0ee; line-height: 1.5; }
+
+    #board { display: flex; flex: 1; flex-direction: column; padding: 1.5rem 2rem 2.5rem; max-width: 1200px; width: 100%; margin: 0 auto; }
+    .board-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.25rem; padding-bottom: 1rem; border-bottom: 1px solid #e5e5e5; }
+    .board-header h2 { font-size: 18px; font-weight: 600; letter-spacing: -0.02em; }
+    .board-header .meta { font-size: 13px; color: #6b7280; margin-top: 2px; }
+    .btn-secondary { padding: 7px 14px; font-size: 13px; font-weight: 500; background: #fff; color: #1a1a1a; border: 1px solid #e5e5e5; border-radius: 8px; cursor: pointer; }
+    .btn-secondary:hover { background: #f5f5f3; }
+    .summary { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1px; background: #e5e5e5; border: 1px solid #e5e5e5; border-radius: 10px; overflow: hidden; margin-bottom: 1.25rem; }
+    .summary .stat-value { font-size: 22px; }
+    .findings { background: #fff; border: 1px solid #e5e5e5; border-radius: 10px; padding: 14px 18px; margin-bottom: 1.25rem; font-size: 13px; line-height: 1.6; color: #374151; }
+    .findings h3 { font-size: 13px; font-weight: 600; color: #1a1a1a; margin-bottom: 6px; }
+    .findings ul { padding-left: 18px; }
+    .table-wrap { background: #fff; border: 1px solid #e5e5e5; border-radius: 10px; overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 820px; }
+    th { text-align: left; font-weight: 600; font-size: 12px; color: #6b7280; padding: 10px 12px; border-bottom: 1px solid #e5e5e5; background: #fafaf9; cursor: pointer; white-space: nowrap; user-select: none; }
+    th.num, td.num { text-align: right; }
+    th .arrow { color: #00B4CC; margin-left: 3px; }
+    td { padding: 10px 12px; border-bottom: 1px solid #f0f0ee; vertical-align: middle; font-variant-numeric: tabular-nums; }
+    tr.row { cursor: pointer; }
+    tr.row:hover td { background: #fafaf9; }
+    .company { font-weight: 600; }
+    .chev { display: inline-block; color: #9ca3af; margin-right: 6px; transition: transform 0.15s; }
+    tr.open .chev { transform: rotate(90deg); }
+    .chip { display: inline-block; min-width: 36px; padding: 2px 8px; border-radius: 6px; text-align: center; font-weight: 600; font-size: 12px; }
+    .overall { font-weight: 700; font-size: 14px; }
+    tr.detail td { background: #fafaf9; padding: 12px 16px 16px 34px; font-variant-numeric: normal; }
+    .detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 28px; font-size: 13px; line-height: 1.55; color: #374151; }
+    .detail-grid .k { font-size: 11px; font-weight: 600; color: #6b7280; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 2px; }
+    .quote { font-style: italic; color: #1a1a1a; }
+    .pending { margin-top: 1.25rem; font-size: 13px; color: #6b7280; line-height: 1.6; }
+    .pending strong { color: #1a1a1a; }
+    .method { margin-top: 1.25rem; background: #fff; border: 1px solid #e5e5e5; border-radius: 10px; padding: 14px 18px; font-size: 13px; line-height: 1.6; color: #374151; }
+    .method summary { font-weight: 600; color: #1a1a1a; cursor: pointer; }
+    .method p { margin-top: 8px; }
+    footer { text-align: center; padding: 1.25rem; font-size: 12px; color: #9ca3af; border-top: 1px solid #e5e5e5; background: #fff; }
+    footer a { color: #6b7280; text-decoration: none; }
+    @media (max-width: 760px) {
+      #board { padding: 1rem; }
+      .summary { grid-template-columns: repeat(3, 1fr); }
+      .detail-grid { grid-template-columns: 1fr; }
+      .stat-value { font-size: 20px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .bar-fill, .chev { transition: none; } }
+    .sub-banner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; background: #eef2ff; border: 1px solid #c7d2fe; border-radius: 10px; padding: 14px 18px; margin-bottom: 1.25rem; font-size: 14px; color: #1e1b4b; }
+    .sub-banner p { margin: 0; line-height: 1.5; }
+    .sub-banner .muted { font-size: 12px; color: #6366f1; }
+    .btn-sub { padding: 9px 16px; font-size: 14px; font-weight: 500; background: #4f46e5; color: #fff; border-radius: 8px; text-decoration: none; white-space: nowrap; }
+    .btn-sub:hover { background: #4338ca; }
+    .btn-skip { font-size: 13px; color: #6b7280; background: none; border: none; cursor: pointer; text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="clm-logo.jpg" alt="B2B CLM 300+" style="height:28px;border-radius:4px;vertical-align:middle;" />
+    </div>
+  </header>
+
+  <main>
+    <div id="board">
+      <div class="board-header">
+        <div>
+          <h2>B2B CLM 300+ Q3 2026 Earnings Call Analysis</h2>
+          <div class="meta" id="board-meta"></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;">
+          <img src="appcues-logo.svg" alt="Sponsored by Appcues" style="height:18px;" />
+          <a class="btn-secondary" style="text-decoration:none;" href="clm-hub.html">CLM Hub</a>
+          <a class="btn-secondary" style="text-decoration:none;" id="airtable-btn" href="#" target="_blank" hidden>Open in Airtable</a>
+          <a class="btn-sub" href="https://b2bclm.beehiiv.com/" target="_blank">Subscribe</a>
+        </div>
+      </div>
+
+      <div class="sub-banner" id="sub-banner">
+        <p><strong>Free and open to everyone.</strong> Want next quarter's scores in your inbox? Subscribe to B2B CLM 300+.<br /><span class="muted">Optional &mdash; you don't need to subscribe to use this analysis.</span></p>
+        <div style="display:flex;align-items:center;gap:12px;">
+          <a class="btn-sub" href="https://b2bclm.beehiiv.com/" target="_blank">Subscribe free</a>
+          <button class="btn-skip" onclick="document.getElementById('sub-banner').style.display='none'">No thanks</button>
+        </div>
+      </div>
+
+      <div class="summary" id="summary"></div>
+
+      <div class="findings">
+        <h3>What stands out so far</h3>
+        <ul>
+          <li><strong>Engagement shows up as events.</strong> When executives talk about engaging customers, it's mostly their own customer conferences, like Workday Rising, Zeta Live, AppFolio's FUTURE and Procore's Groundbreak.</li>
+          <li><strong>GRR is still rare.</strong> Only 3 of 67 companies (Procore, Workday and Workiva) gave a specific GRR figure. NRR is far more common.</li>
+          <li><strong>Some put the customer's voice on the call.</strong> AppFolio, Sage and Cloudflare read customer quotes or played customer videos, and their Advocacy scores show it.</li>
+          <li><strong>Data platforms grow accounts but rarely talk retention.</strong> Snowflake (NRR 129%) and MongoDB (121%) scored high on Expansion but near the bottom on Retention and Advocacy.</li>
+          <li><strong>Asana is the new #2.</strong> At 54.0 it trails only Klaviyo, with NRR, case studies with ROI, a 1,000+ person customer event and six named customers.</li>
+          <li><strong>Infrastructure calls barely mention customers.</strong> Broadcom, Cisco, Oracle and the AWS part of Amazon's call scored lowest, focused on capacity and orders.</li>
+        </ul>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-key="company">Company</th>
+              <th class="num" data-key="overall">Overall</th>
+              <th class="num" data-key="exp">Expansion</th>
+              <th class="num" data-key="ret">Retention</th>
+              <th class="num" data-key="ado">Adoption</th>
+              <th class="num" data-key="eng">Engagement</th>
+              <th class="num" data-key="adv">Advocacy</th>
+              <th class="num" data-key="named">Named customers</th>
+              <th data-key="nrr">NRR</th>
+              <th data-key="grr">GRR</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <p style="font-size:12px;color:#9ca3af;margin-top:8px;">Tap a company for named customers, disclosed metrics and a quote. Tap a column header to sort.</p>
+
+      <p class="pending" id="pending"></p>
+
+      <details class="method">
+        <summary>How the scores work</summary>
+        <p>Each call is scored 0&ndash;100 on five dimensions by counting lifecycle keywords in what management says across the full transcript (prepared remarks and Q&amp;A answers, not analyst questions). Engagement includes company-run customer conferences, events and conversations with customers; paid events sold as a product (such as Gartner's and Forrester's) don't count. Scoring bands: 0 means no mentions, 21&ndash;40 a few passing mentions, 41&ndash;60 a recurring theme, 61&ndash;80 a strong theme or a disclosed metric, and 81&ndash;100 central to the call. A specific NRR figure lifts Expansion and a GRR figure lifts Retention.</p>
+        <p>Advocacy adds 2 points for each customer named on the call, up to 10 points. Anonymized examples ("a large bank") and partners don't count. Overall is the equal-weighted average of the five, rounded up to one decimal.</p>
+        <p>One call is one datapoint. These scores track how companies talk on earnings calls quarter to quarter, and are not comparable with the CLM Radar Report, which draws on a year of investor communications.</p>
+      </details>
+    </div>
+  </main>
+
+  <footer>
+    <a href="https://b2bclm.beehiiv.com/" target="_blank">B2B CLM 300+</a> &middot; Powered by Repetitos
+  </footer>
+
+  <script>
+    // ---- Data: Q3 2026 earnings calls (update each batch) ----
+    var UPDATED = 'Dec 10, 2026';
+    var PENDING = [];
+    var DATA = [
+      { company: 'Adobe', exp: 55, ret: 25, ado: 58, eng: 28, adv: 40, named: 20, nrr: 'Enterprise NDR 108%', grr: 'Not disclosed',
+        customers: 'American Express, AstraZeneca, Coca-Cola, Home Depot, Kroger, Toyota, Walmart, and 13 more', metrics: 'Enterprise net dollar retention 108%; retention \'stable\'. Ending ARR growth 9.5%, below target. 1,800+ customers with $1M+ book of business.',
+        quote: '"They want us to prove our value before they buy."', who: 'Anil Chakravarthy, CEO' },
+      { company: 'Broadcom', exp: 12, ret: 0, ado: 32, eng: 30, adv: 2, named: 1, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'Anthropic', metrics: 'AI semiconductor call; most customers are five frontier model builders. No retention or advocacy language.',
+        quote: '"We are working with all 5 of these frontier model builders on their XPU roadmap."', who: 'Hock Tan, CEO' },
+      { company: 'Asana', exp: 75, ret: 65, ado: 60, eng: 25, adv: 45, named: 6, nrr: '97%', grr: 'Not disclosed',
+        customers: 'Aetna, RBC, Amsive, Array Behavioral Care, Paramount Skydance, XYMOGEN', metrics: 'NRR 97% (core and $100K+ customers 99%). Aetna 13x ROI case study. Work Innovation Summit drew 1,000+.',
+        quote: '"When customers trial the product, they have a very good experience and they convert very nicely."', who: 'Dan Rogers, CEO' },
+      { company: 'GitLab', exp: 62, ret: 40, ado: 72, eng: 15, adv: 27, named: 1, nrr: 'DBNR 119%', grr: 'Above 90%',
+        customers: 'Jaguar Land Rover', metrics: 'DBNR 119%; gross retention \'well above 90%\'. Consumption-heavy call.',
+        quote: '"Customers are finding it valuable because they\'re able to standardize the agentic approach."', who: 'Bill Staples, CEO' },
+      { company: 'DocuSign', exp: 60, ret: 35, ado: 62, eng: 28, adv: 10, named: 6, nrr: 'Above 103%', grr: 'Not disclosed',
+        customers: 'BHI, Banco Bradesco, FEMA, BILL, SEI, Funding Circle', metrics: 'Dollar net retention over 103%. First-time IAM upsell above 30%. CEO meets 5+ enterprise customers a week.',
+        quote: '"This topic comes up in literally every meeting."', who: 'Allan Thygesen, CEO' },
+      { company: 'Samsara', exp: 45, ret: 10, ado: 65, eng: 35, adv: 32, named: 7, nrr: 'About 115% (target)', grr: 'Not disclosed',
+        customers: 'Old Dominion, Dyno Nobel, Southwest Airlines, Florida DOT, American Waste Control, and 2 more', metrics: 'DBNR around its 115% target. Go Beyond event attendance up 150%+; CEO customer visits.',
+        quote: '"Our largest customers invest approximately 80% of their revenue on their operations."', who: 'Dominic Phillips, CFO' },
+      { company: 'Box', exp: 62, ret: 30, ado: 50, eng: 38, adv: 5, named: 0, nrr: '107%', grr: 'Not disclosed',
+        customers: 'None named', metrics: 'NRR 107%; full churn 3%. BoxWorks cited 6 times.',
+        quote: '"Early customers tell us it means they can automate far more processes."', who: 'Aaron Levie, CEO' },
+      { company: 'Sprinklr', exp: 45, ret: 45, ado: 38, eng: 30, adv: 23, named: 4, nrr: 'NDER 101%', grr: 'Not disclosed',
+        customers: 'Bridgestone, Lenovo, L\'Oréal, Uber', metrics: 'Net dollar expansion 101% (111% for $1M+ customers). Renewal rate up about 10 points.',
+        quote: '"Reflecting the confidence our customers are placing in our unified platform."', who: 'Anthony Coletta, CFO' },
+      { company: 'Salesforce', exp: 42, ret: 28, ado: 50, eng: 22, adv: 38, named: 18, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'Nestlé, Mastercard, Booking, HMRC, Southwest, the VA, Dell, Stripe, and more', metrics: '\'Healthy renewals\' (no figure). Dreamforce and World Tour. Forward-deployed engineering customers 8x more likely to be consistent AI users.',
+        quote: '"It\'s like a buff in a video game. It\'s like a quality of life upgrade for you as a worker."', who: 'Stokes, Salesforce' },
+      { company: 'ServiceTitan', exp: 22, ret: 10, ado: 60, eng: 45, adv: 12, named: 1, nrr: 'Above 110%', grr: 'Not disclosed',
+        customers: 'Riley Plumbing Heating & Air', metrics: 'NDR above 110%. Pantheon cited about 11 times. A customer was quoted on the call.',
+        quote: '"I continue to be excited about the outcomes our customers are seeing with Max."', who: 'Ara Mahdessian, CEO' },
+      { company: 'Okta', exp: 60, ret: 25, ado: 38, eng: 20, adv: 5, named: 0, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'None named', metrics: 'NRR \'nice uptick\', gross retention \'very healthy\' (no figures).',
+        quote: '"They want to move fast with AI without losing visibility or control."', who: 'Todd McKinnon, CEO' },
+      { company: 'Snowflake', exp: 62, ret: 18, ado: 42, eng: 12, adv: 10, named: 11, nrr: '129%', grr: 'Not disclosed',
+        customers: 'Cisco, Bloomberg, State Street, Qantas, Kraft Heinz, Chipotle, Sanofi, and more', metrics: 'NRR 129%. Consumption and expansion call.',
+        quote: '"Deals like this as Snowflake\'s ultimate secret weapon because they happen in the context of a trustworthy relationship."', who: 'Sridhar Ramaswamy, CEO' },
+      { company: 'MongoDB', exp: 61, ret: 5, ado: 45, eng: 25, adv: 2, named: 1, nrr: '121%', grr: 'Not disclosed',
+        customers: 'Mecka AI', metrics: 'Net ARR expansion rate 121%. Little retention talk.',
+        quote: '"Customers consistently want more capabilities on the platform they already trust wherever they run it."', who: 'Dev Ittycheria, CEO' },
+      { company: 'Veeva', exp: 10, ret: 15, ado: 45, eng: 25, adv: 20, named: 0, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'None named', metrics: 'Q&A only; prepared remarks posted separately. Go-lives and Vault CRM migrations.',
+        quote: '"We have the trust of the customers."', who: 'Peter Gassner, CEO' },
+      { company: 'Workday', exp: 25, ret: 65, ado: 75, eng: 42, adv: 10, named: 10, nrr: 'Not disclosed', grr: '97%',
+        customers: 'Wolters Kluwer, Rio Tinto, HelloFresh, WPP, Google, State of Oklahoma, and more', metrics: 'GRR 97%. Net expansion drove about 65% of subscription growth.',
+        quote: '"What we learn solving a problem for 1 customer goes straight back into our agents for every customer."', who: 'Gerrit Kazmaier, President' },
+      { company: 'Figma', exp: 65, ret: 55, ado: 78, eng: 25, adv: 35, named: 5, nrr: 'NDR 131%', grr: 'Mid-to-high 90s',
+        customers: 'Uber, Granola, Harvey, Merkle, Cox Automotive', metrics: 'NDR 131%, fifth straight quarter above 130%. GRR mid-to-high 90s.',
+        quote: '"Whether it\'s through expansion, upgrades or AI monetization, our customers are doubling down on Figma."', who: 'Praveer Melwani, CFO' },
+      { company: 'HubSpot', exp: 62, ret: 55, ado: 75, eng: 22, adv: 14, named: 2, nrr: '101%', grr: 'High 80s (gross dollar)',
+        customers: 'Kaplan Early Learning, Eventus', metrics: 'NRR 101%. Customer dollar retention (gross) in the high 80s.',
+        quote: '"Customers need hands-on support to turn AI trials into real outcomes."', who: 'Yamini Rangan, CEO' },
+      { company: 'Zeta Global', exp: 70, ret: 5, ado: 70, eng: 62, adv: 15, named: 0, nrr: 'Above 115%', grr: 'Not disclosed',
+        customers: 'None named (5 anonymized)', metrics: 'NRR above the top of its 110-115% model; Athena adopters 500+ bps higher. Zeta Live cited often.',
+        quote: '"We have no customer engagement that I know of where we don\'t directly interact with the CMO, CTO and CIO today."', who: 'David Steinberg, CEO' },
+      { company: 'Workiva', exp: 62, ret: 65, ado: 25, eng: 22, adv: 38, named: 4, nrr: '110%', grr: '97%',
+        customers: 'SpaceX, Lime, Braveheart, Orion180', metrics: 'NRR 110%. GRR 97%, above its 96% target.',
+        quote: '"Even the companies building the AI economy rely on Workiva when accuracy, control, and public market scrutiny matter most."', who: 'Julie Iskow, CEO' },
+      { company: 'Intuit', exp: 45, ret: 61, ado: 42, eng: 45, adv: 15, named: 0, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'None named', metrics: 'Customer retention 83% (in the 90s excluding business closures). Accountants drive ~20% of Enterprise Suite deals.',
+        quote: '"Customers in general save about 30% of their time not doing manual work."', who: 'Sasan Goodarzi, CEO' },
+      { company: 'Zoom', exp: 61, ret: 61, ado: 45, eng: 25, adv: 15, named: 7, nrr: 'NDE 100%', grr: 'Not disclosed',
+        customers: 'SolarWinds, Foundever, DSI Systems, ElevenLabs, American Home Insurance Agency, SmartLink, 3HTi', metrics: 'Enterprise net dollar expansion 100% (highest in 11 quarters). Online monthly churn 2.8%.',
+        quote: '"As long as they know Zoom already had a solution, they really trust Zoom."', who: 'Eric Yuan, CEO' },
+      { company: 'monday.com', exp: 62, ret: 12, ado: 72, eng: 45, adv: 15, named: 0, nrr: 'NDR 108%', grr: 'Not disclosed',
+        customers: 'None named', metrics: 'NDR 108%; higher SMB logo churn. Elevate conference and customer feedback cited.',
+        quote: '"A sign of the trust large enterprises place in our platform."', who: 'Roy Mann, Co-CEO' },
+      { company: 'F5', exp: 50, ret: 30, ado: 60, eng: 18, adv: 46, named: 2, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'Indosat Ooredoo Hutchison, Telenor', metrics: '\'Strong renewal rates\' (no figure). 29% of top 1,000 customers use 3+ product families. ~9 customer wins told as stories.',
+        quote: '"Our customers did not have to write a new rule and they stayed protected while they patched."', who: 'François Locoh-Donou, CEO' },
+      { company: 'Atlassian', exp: 68, ret: 18, ado: 65, eng: 42, adv: 10, named: 5, nrr: 'Above 120%', grr: 'Not disclosed',
+        customers: 'Infosys, SAP, Workday, Westpac, Morgan Stanley', metrics: 'Net retention \'well over the 120 mark.\' Team \'26 and 100+ customer conversations.',
+        quote: '"Customers are deepening their commitment to Atlassian. They see Cloud as the final destination."', who: 'James Chuong, CFO' },
+      { company: 'Nutanix', exp: 62, ret: 28, ado: 45, eng: 25, adv: 40, named: 0, nrr: '105%', grr: 'Not disclosed',
+        customers: 'None named', metrics: 'NRR 105%, down slightly. Advocacy is mostly new-logo talk.',
+        quote: '"They view Nutanix as a complete future-ready partner."', who: 'Rajiv Ramaswami, CEO' },
+      { company: 'Trimble', exp: 55, ret: 35, ado: 45, eng: 45, adv: 17, named: 1, nrr: 'About 110% (AECO)', grr: 'Close to 100% (Transporeon)',
+        customers: 'MJ Church', metrics: 'AECO net retention about 110%; Transporeon gross retention close to 100%. Trimble Dimensions cited ~7x.',
+        quote: '"The customer does not care about AECO or field. It is Trimble construction capabilities."', who: 'Rob Painter, CEO' },
+      { company: 'Amplitude', exp: 65, ret: 35, ado: 62, eng: 25, adv: 10, named: 11, nrr: 'NDR 105%', grr: 'Not disclosed',
+        customers: 'T-Mobile, SoFi, Adidas, Hilton, Coursera, F5, Kalshi, and more', metrics: 'NDR 105% (pro forma). Multi-product customers are 81% of ARR.',
+        quote: '"Everything is better with enterprise clients."', who: 'Andrew Casey, CFO' },
+      { company: 'ZoomInfo', exp: 61, ret: 42, ado: 60, eng: 20, adv: 13, named: 4, nrr: '88%', grr: 'Not disclosed',
+        customers: 'Tishman Speyer, Audacy, Garner Health, SurveyMonkey', metrics: 'NRR 88% (down from 89%). Customers who left are coming back.',
+        quote: '"They are getting burned by promises from other providers in the space."', who: 'Henry Schuck, CEO' },
+      { company: 'Twilio', exp: 62, ret: 0, ado: 60, eng: 35, adv: 38, named: 8, nrr: 'DBNE 114%', grr: 'Not disclosed',
+        customers: 'Rivian, HUGO BOSS, Gong, ElevenLabs, Ushur, Eltropy, Chapter, Meera.ai', metrics: 'Dollar-based net expansion 114% (~4 pts from carrier fees). No retention language at all.',
+        quote: '"Customers grow with Twilio because we provide global scale and rich context."', who: 'Khozema Shipchandler, CEO' },
+      { company: 'Cloudflare', exp: 72, ret: 20, ado: 42, eng: 30, adv: 29, named: 2, nrr: 'DBNR 122%', grr: 'Not disclosed',
+        customers: 'Meta, OpenAI', metrics: 'Dollar-based net retention 122%, up from 120%. Customer quotes read on the call.',
+        quote: '"Without Cloudflare\'s Dynamic Workers, we wouldn\'t be able to build what we want to build."', who: 'Matthew Prince, CEO (quoting a customer)' },
+      { company: 'Paylocity', exp: 58, ret: 25, ado: 35, eng: 42, adv: 20, named: 0, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'None named', metrics: 'Client retention \'strong\' (no figure). Elevate Client Conference and broker referrals.',
+        quote: '"Strong attach rates and broad-based interest from both new and existing clients."', who: 'Toby Williams, CEO' },
+      { company: 'RingCentral', exp: 45, ret: 30, ado: 45, eng: 20, adv: 44, named: 1, nrr: 'Monthly 99%+', grr: 'Not disclosed',
+        customers: 'Destination Pet', metrics: 'Monthly net retention above 99%; AI cohort over 100%.',
+        quote: '"In less than a month, we are already seeing early traction with thousands of active customers."', who: 'Kira Makagon, President and COO' },
+      { company: 'NICE', exp: 61, ret: 25, ado: 60, eng: 25, adv: 10, named: 0, nrr: 'Cloud NRR 106%', grr: 'Not disclosed',
+        customers: 'None named', metrics: 'Cloud NRR 106% excluding a customer credit. \'Great customer references.\'',
+        quote: '"At this scale, customer experience is mission-critical."', who: 'Scott Russell, CEO' },
+      { company: 'Sage', exp: 61, ret: 30, ado: 38, eng: 22, adv: 26, named: 2, nrr: '103%', grr: 'Not disclosed',
+        customers: 'Bureau 4, Trinity Dental', metrics: 'NRR 103% (up from 101%). Churn \'low and stable.\' Customer testimonial videos played on the call.',
+        quote: '"Sage is becoming increasingly valuable to our customers."', who: 'CFO' },
+      { company: 'Elastic', exp: 45, ret: 40, ado: 70, eng: 22, adv: 0, named: 0, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'None named', metrics: 'Consumption-heavy call. No NRR stated on the call.',
+        quote: '"The customer views using AI as essential to keeping pace with increasingly sophisticated AI-driven threats."', who: 'Ash Kulkarni, CEO' },
+      { company: 'Paychex', exp: 30, ret: 55, ado: 28, eng: 18, adv: 42, named: 0, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'None named', metrics: '\'Record\' client retention (no figure). Referrals up 43%; NPS cited.',
+        quote: '"We\'re at record level PEO retention, and that beat our record of last year in the first quarter."', who: 'John Gibson, CEO' },
+      { company: 'CrowdStrike', exp: 70, ret: 15, ado: 45, eng: 32, adv: 10, named: 0, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'None named', metrics: 'Net and gross retention \'improved\' (no figures). Call also announced the Zscaler acquisition.',
+        quote: '"Flex delivers larger lands, larger expansions, more products per customer, and faster time to value."', who: 'George Kurtz, CEO' },
+      { company: 'Autodesk', exp: 35, ret: 45, ado: 50, eng: 22, adv: 10, named: 5, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'DPR Construction, Span, Foth, John Zink, Claret', metrics: 'Renewal rates \'strong\' (no figure). Largest-ever enterprise agreement.',
+        quote: '"The company increasingly sees Autodesk not simply as a software provider, but as a platform partner."', who: 'Andrew Anagnost, CEO' },
+      { company: 'AppFolio', exp: 25, ret: 12, ado: 12, eng: 40, adv: 58, named: 4, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'Eucalyptus, Max Property Management, Merge Urban Development, RENOSY', metrics: 'No Q&A held; prepared remarks only. Customer quotes, stories and G2 reviews. FUTURE conference.',
+        quote: '"Our goal is to enable this type of transformation for any operator in our industry."', who: 'Shane Trigg, CEO' },
+      { company: 'Concentrix', exp: 35, ret: 61, ado: 38, eng: 0, adv: 10, named: 1, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'Currys', metrics: '98% client retention rate (client count, not GRR). Over 90% of top 100 clients expanded into new services.',
+        quote: '"All of our top five clients and more than 90% of our top 100 clients have expanded into new services."', who: 'Chris Caldwell, CEO' },
+      { company: 'Microsoft', exp: 42, ret: 0, ado: 48, eng: 18, adv: 35, named: 26, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'Volkswagen, Unilever, Rolls-Royce, BlackRock, KPMG, and 21 more', metrics: 'No retention metrics. Whole call scored (Azure plus Microsoft 365).',
+        quote: '"Customers are increasingly turning to Copilot to get real work done."', who: 'Satya Nadella, CEO' },
+      { company: 'BILL', exp: 45, ret: 28, ado: 50, eng: 0, adv: 14, named: 2, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'AdvicePeriod, DocuSign', metrics: 'Unit retention improved 5 straight quarters (no NRR figure). A customer quote was read on the call.',
+        quote: '"No customer asked for this. We built it proactively because we know our customers\' workflows and their pain points."', who: 'René Lacerte, CEO' },
+      { company: 'SAP', exp: 45, ret: 0, ado: 50, eng: 28, adv: 10, named: 30, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'AstraZeneca, Roche, Mondelez, Henkel, Panasonic, and about 25 more', metrics: 'No retention language. TechEd and CEO customer visits.',
+        quote: '"Our customers see AI as a critical lever for competitiveness and resilience."', who: 'Christian Klein, CEO' },
+      { company: 'Alphabet (Google Cloud)', exp: 40, ret: 0, ado: 50, eng: 0, adv: 40, named: 18, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'Apple, BNP Paribas, Tata Steel, Ulta, Deutsche Telekom, Etsy, and more', metrics: 'Cloud remarks only. Gemini Enterprise users from Q3 2025 quadrupled spend; ~90% of Fortune 100 on Gemini Enterprise.',
+        quote: '"Customers who used Gemini Enterprise in Q3 2025 more than quadrupled their spend with us year-over-year."', who: 'Thomas Kurian, CEO, Google Cloud' },
+      { company: 'Pega', exp: 5, ret: 5, ado: 35, eng: 42, adv: 25, named: 0, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'None named', metrics: 'No retention metrics. Client and executive engagement; PegaWorld.',
+        quote: '"Our clients are very committed to Pega and committed over a long-term."', who: 'Ken Stillwell, COO and CFO' },
+      { company: 'Five9', exp: 45, ret: 15, ado: 28, eng: 0, adv: 12, named: 0, nrr: 'DBR 109%', grr: 'Not disclosed',
+        customers: 'None named', metrics: 'Subscription dollar-based retention 109% (up from 107%).',
+        quote: '"Customers have moved past the POCs and now are in adoption."', who: 'Amit Mathradas, CEO' },
+      { company: 'Oracle', exp: 5, ret: 12, ado: 38, eng: 25, adv: 15, named: 6, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'Uber, Stanford, MUFG, Saudi National Bank, Petronas, Every Man Jack', metrics: 'Infrastructure-heavy call; GPU renewals priced ~20% higher.',
+        quote: '"Customers are using our AI built into our Fusion applications and our application stack every day."', who: 'Mike Sicilia, CEO' },
+      { company: 'Dropbox', exp: 20, ret: 12, ado: 20, eng: 15, adv: 14, named: 2, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'Railway, Fal', metrics: 'Light customer language. 18.2M paying users.',
+        quote: '"Customers are using Dropbox to find old files and images just by describing them."', who: 'Ashraf Alkarmi, Co-CEO' },
+      { company: 'Amazon (AWS)', exp: 5, ret: 0, ado: 42, eng: 18, adv: 15, named: 10, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'Capital One, Robinhood, 3M, Southwest Airlines, Mondelez, and more', metrics: 'AWS remarks only. Growth and capacity focus; no expansion or retention language.',
+        quote: '"The interest from customers exceeds anything we have ever seen for a new security service."', who: 'Andy Jassy, CEO' },
+      { company: 'Cisco', exp: 20, ret: 0, ado: 22, eng: 22, adv: 4, named: 2, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'HUMAIN, G42', metrics: 'Infrastructure and AI orders call; no retention or advocacy language.',
+        quote: '"While customers want to move fast, they want to do this right."', who: 'Chuck Robbins, CEO' },
+      { company: 'Klaviyo', exp: 75, ret: 48, ado: 82, eng: 35, adv: 65, named: 7, nrr: '108%', grr: 'Not disclosed',
+        customers: 'Scheels, Vital Proteins, Dermalogica, ButcherBox, Bagel Brands, Malbon Golf, Frasers Group',
+        metrics: 'NRR 108%. Gross retention described as "held steady."',
+        quote: '"multiple-product customers have a 7 point better retention rate than single-product customers."', who: 'Erica Smith, CFO' },
+      { company: 'Dynatrace', exp: 88, ret: 78, ado: 62, eng: 5, adv: 30, named: 0, nrr: '109%', grr: 'Mid-90s',
+        customers: 'None named (8 anonymized examples)', metrics: 'NRR 109% (trailing 12 months). GRR in the mid-90s.',
+        quote: '"customers that are on a DPS contract expanded at a much more rapid rate"', who: 'Jim Benson, CFO' },
+      { company: 'Sprout Social', exp: 50, ret: 32, ado: 52, eng: 32, adv: 38, named: 3, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'Chicago Cubs, Cornerstone Building Brands, Tag Americas', metrics: 'Retention described as stable; no figures. Cites G2 reports.',
+        quote: '"we were pleased to see customer retention remain stable in this cohort."', who: 'Ryan Barretto, CEO' },
+      { company: 'Datadog', exp: 50, ret: 70, ado: 62, eng: 5, adv: 5, named: 0, nrr: 'Low 120s', grr: 'Mid-to-high 90s',
+        customers: 'None named (8 anonymized deals)', metrics: 'NRR in the low 120s. GRR mid-to-high 90s.', quote: '', who: '' },
+      { company: 'Freshworks', exp: 85, ret: 12, ado: 45, eng: 0, adv: 14, named: 2, nrr: 'NDR 106%', grr: 'Not disclosed',
+        customers: 'Amwins, Tower Federal Credit Union', metrics: 'Net dollar retention 106% (excluding Device42).',
+        quote: '"And they are then talking to their peers and recommending us."', who: 'Dennis Woodside, CEO' },
+      { company: 'ServiceNow', exp: 10, ret: 35, ado: 92, eng: 22, adv: 10, named: 6, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'Salvation Army (Australia), Jack Henry, Nestlé, IHG, Aramco Digital, Accenture', metrics: '98% renewal rate.',
+        quote: '"customers receiving the support saw AI adoption progress twice as fast"', who: 'Gina Mastantuono, President and CFO' },
+      { company: 'Procore', exp: 35, ret: 40, ado: 35, eng: 50, adv: 20, named: 6, nrr: 'Not disclosed', grr: '95%',
+        customers: 'Suffolk, Schneider Electric Secure Power, McCown Gordon, Switch, Ferrovial, and one more', metrics: 'GRR 95%, consistent across quarters.', quote: '', who: '' },
+      { company: 'Forrester', exp: 22, ret: 60, ado: 22, eng: 25, adv: 0, named: 0, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'None named', metrics: 'Client retention 78%; wallet retention 89%.',
+        quote: '"Forrester clients value frictionless access to our research"', who: 'George Colony, CEO' },
+      { company: 'Palo Alto Networks', exp: 58, ret: 0, ado: 52, eng: 0, adv: 10, named: 0, nrr: '~120%*', grr: 'Not disclosed',
+        customers: 'None named', metrics: '*NRR of about 120% for platformized customers only.', quote: '', who: '' },
+      { company: 'DigitalOcean', exp: 42, ret: 0, ado: 70, eng: 0, adv: 7, named: 1, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'Amplitude', metrics: 'No retention metrics.',
+        quote: '"Customers that come for GPUs stay for tokens, agent sandboxes, and runtime."', who: 'Paddy Srinivasan, CEO' },
+      { company: 'Rapid7', exp: 5, ret: 42, ado: 22, eng: 25, adv: 22, named: 0, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'None named (3 anonymized wins)', metrics: 'Retention discussed qualitatively; mentions a customer summit.', quote: '', who: '' },
+      { company: 'Gartner', exp: 0, ret: 82, ado: 5, eng: 42, adv: 5, named: 0, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'None named', metrics: 'Wallet retention 98% (GTS) and 99% (GBS).',
+        quote: '"Clients highly value our proactive engagement."', who: 'Gene Hall, CEO' },
+      { company: 'IBM', exp: 38, ret: 0, ado: 45, eng: 0, adv: 4, named: 2, nrr: '130%+*', grr: 'Not disclosed',
+        customers: 'AT&T, General Motors', metrics: '*NRR of 130%+ for the ELA business only.',
+        quote: '"directly a cross-sell and upsell on top of Confluent"', who: 'Arvind Krishna, CEO' },
+      { company: 'Verisk', exp: 22, ret: 22, ado: 35, eng: 28, adv: 5, named: 0, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'None named', metrics: 'No retention metrics.',
+        quote: '"clients are choosing to expand and extend their relationships with us"', who: 'Lee Shavel, CEO' },
+      { company: 'Palantir', exp: 40, ret: 0, ado: 32, eng: 45, adv: 10, named: 8, nrr: '165%', grr: 'Not disclosed',
+        customers: 'L3Harris, McCarthy Building Companies, Tampa General, AIG, Optum Serve, FAA, U.S. Army, Department of War', metrics: 'NRR 165%.',
+        quote: '"Customers that struggle the most are narrowly focused on reducing cost."', who: 'Shyam Sankar, CTO' },
+      { company: 'Shopify', exp: 0, ret: 5, ado: 48, eng: 22, adv: 10, named: 15, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'Balmain, MAC, Clinique, Lululemon, Canada Goose, The Body Shop, BevMo, Skims, Givenchy, Jacquemus, Chaumet, Acne Studios, Alice and Olivia, Omaha Steaks, Burton', metrics: 'No retention metrics.', quote: '', who: '' },
+      { company: 'Paycom', exp: 5, ret: 0, ado: 32, eng: 0, adv: 5, named: 0, nrr: 'Not disclosed', grr: 'Not disclosed',
+        customers: 'None named', metrics: 'Mentions higher net promoter scores.',
+        quote: '"Our clients are not paying for tokens on our system."', who: 'Chad Richison, CEO' }
+    ];
+    var DIMS = [['exp', 'Expansion'], ['ret', 'Retention'], ['ado', 'Adoption'], ['eng', 'Engagement'], ['adv', 'Advocacy']];
+
+    function roundUp1(x) { return Math.ceil(x * 10 - 1e-9) / 10; }
+    DATA.forEach(function(d) { d.overall = roundUp1((d.exp + d.ret + d.ado + d.eng + d.adv) / 5); });
+    function avg(key) { return roundUp1(DATA.reduce(function(s, d) { return s + d[key]; }, 0) / DATA.length); }
+    function isFigure(v) { return /\d/.test(v) && !/^(Low|Mid|High|Above|About|Monthly)/i.test(v); }
+
+    // ---- Public snapshot on the gate ----
+    function renderGate() {
+      document.getElementById('gate-sub').textContent = 'Updated ' + UPDATED + ' · more added as transcripts are posted';
+      document.getElementById('g-count').textContent = DATA.length;
+      document.getElementById('g-avg').textContent = avg('overall').toFixed(1);
+      document.getElementById('g-nrr').textContent = DATA.filter(function(d) { return isFigure(d.nrr); }).length + ' of ' + DATA.length;
+      document.getElementById('g-grr').textContent = DATA.filter(function(d) { return isFigure(d.grr); }).length + ' of ' + DATA.length;
+      var wrap = document.getElementById('g-bars');
+      DIMS.forEach(function(dim) {
+        var v = avg(dim[0]);
+        var row = document.createElement('div');
+        row.className = 'bar-row';
+        row.innerHTML = '<span class="bar-name"></span><div class="bar-track"><div class="bar-fill"></div></div><span class="bar-count"></span>';
+        row.querySelector('.bar-name').textContent = dim[1];
+        row.querySelector('.bar-count').textContent = v.toFixed(1);
+        wrap.appendChild(row);
+        var fill = row.querySelector('.bar-fill');
+        requestAnimationFrame(function() { requestAnimationFrame(function() { fill.style.width = v + '%'; }); });
+      });
+    }
+
+    // ---- Subscriber view ----
+    function chipStyle(v) {
+      if (v >= 61) return 'background:#00B4CC;color:#fff;';
+      if (v >= 41) return 'background:#b3e9f0;color:#0b5560;';
+      if (v >= 21) return 'background:#e6f8fa;color:#0b5560;';
+      return 'background:#f0f0ee;color:#6b7280;';
+    }
+    var sortKey = 'overall', sortDir = -1;
+
+    function renderSummary() {
+      var html = '<div class="stat"><div class="stat-value">' + avg('overall').toFixed(1) + '</div><div class="stat-label">Average overall</div></div>';
+      DIMS.forEach(function(dim) {
+        html += '<div class="stat"><div class="stat-value">' + avg(dim[0]).toFixed(1) + '</div><div class="stat-label">' + dim[1] + '</div></div>';
+      });
+      document.getElementById('summary').innerHTML = html;
+      document.getElementById('board-meta').textContent = DATA.length + ' calls scored · Updated ' + UPDATED;
+      document.getElementById('pending').innerHTML = '<strong>Q3 season complete.</strong> All 67 calls scored. Braze (being acquired by Salesforce) and Zscaler (being acquired by CrowdStrike) held no calls.';
+    }
+
+    function esc(s) { var d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+
+    function renderTable() {
+      var rows = DATA.slice().sort(function(a, b) {
+        var x = a[sortKey], y = b[sortKey];
+        if (typeof x === 'string') return x.localeCompare(y) * sortDir;
+        return (x - y) * sortDir;
+      });
+      var tb = document.getElementById('rows');
+      tb.innerHTML = '';
+      rows.forEach(function(d) {
+        var tr = document.createElement('tr');
+        tr.className = 'row';
+        var cells = '<td class="company"><span class="chev">&#9656;</span>' + esc(d.company) + '</td>' +
+          '<td class="num overall">' + d.overall.toFixed(1) + '</td>';
+        DIMS.forEach(function(dim) { cells += '<td class="num"><span class="chip" style="' + chipStyle(d[dim[0]]) + '">' + d[dim[0]] + '</span></td>'; });
+        cells += '<td class="num">' + d.named + '</td><td>' + esc(d.nrr) + '</td><td>' + esc(d.grr) + '</td>';
+        tr.innerHTML = cells;
+        var det = document.createElement('tr');
+        det.className = 'detail';
+        det.style.display = 'none';
+        det.innerHTML = '<td colspan="10"><div class="detail-grid">' +
+          '<div><div class="k">Named customers</div>' + esc(d.customers) + '</div>' +
+          '<div><div class="k">Disclosed metrics</div>' + esc(d.metrics) + '</div>' +
+          (d.quote ? '<div style="grid-column:1/-1;"><div class="k">Quote</div><span class="quote">' + esc(d.quote) + '</span> — ' + esc(d.who) + '</div>' : '') +
+          '</div></td>';
+        tr.addEventListener('click', function() {
+          var open = det.style.display === 'none';
+          det.style.display = open ? 'table-row' : 'none';
+          tr.classList.toggle('open', open);
+        });
+        tb.appendChild(tr);
+        tb.appendChild(det);
+      });
+      document.querySelectorAll('th').forEach(function(th) {
+        var a = th.querySelector('.arrow'); if (a) a.remove();
+        if (th.dataset.key === sortKey) th.insertAdjacentHTML('beforeend', '<span class="arrow">' + (sortDir < 0 ? '↓' : '↑') + '</span>');
+      });
+    }
+
+    document.querySelectorAll('th').forEach(function(th) {
+      th.addEventListener('click', function() {
+        var k = th.dataset.key;
+        if (k === sortKey) sortDir = -sortDir;
+        else { sortKey = k; sortDir = (k === 'company' || k === 'nrr' || k === 'grr') ? 1 : -1; }
+        renderTable();
+      });
+    });
+
+    // ---- Public page: no gate ----
+    var AIRTABLE_URL = ''; // paste the Airtable shared-view link here to show the "Open in Airtable" button
+    if (AIRTABLE_URL) { var ab = document.getElementById('airtable-btn'); ab.href = AIRTABLE_URL; ab.hidden = false; }
+    renderSummary();
+    renderTable();
+  </script>
+
+</body>
+</html>
